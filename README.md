@@ -4,6 +4,11 @@
 
 **ERI Labs · Eric Ren · Jersey City, New Jersey · June 28, 2026**
 
+**https://github.com/ericrenone/CLIMATE-DOES-CHANGE-AND-WARMING-GLOBE-HAPPENS**
+
+**https://github.com/ericrenone/THE-HARDWARE-LOTTERY-WAS-ALWAYS-A-CARBON-EVENT**
+
+
 ---
 
 > *On June 26, 2026, roughly 150 million Europeans experienced temperatures above 35°C. The scientists who study this for a living said the event would have been virtually impossible fifty years ago. They said it is now 200 times more likely than it was just twenty years ago. They said climate change was "unequivocally to blame." And then the next morning, the machines that power modern civilization burned more fossil fuels than the day before.*
